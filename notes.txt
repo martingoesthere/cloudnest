@@ -1,2 +1,3 @@
 ﻿My first day at CloudNest
 Day 1: learned terminal and Git basics
+Day 1: fixed file encoding bug
