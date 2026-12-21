@@ -1,0 +1,11 @@
+
+Pinging google.com [192.178.50.46] with 32 bytes of data:
+Reply from 192.178.50.46: bytes=32 time=49ms TTL=117
+Reply from 192.178.50.46: bytes=32 time=52ms TTL=117
+Reply from 192.178.50.46: bytes=32 time=50ms TTL=117
+Reply from 192.178.50.46: bytes=32 time=50ms TTL=117
+
+Ping statistics for 192.178.50.46:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 49ms, Maximum = 52ms, Average = 50ms
